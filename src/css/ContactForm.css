@@ -1,0 +1,22 @@
+.form-box {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.form-box input,
+.form-box select {
+  padding: 8px;
+  margin: 5px;
+}
+
+.form-box button {
+  padding: 8px 15px;
+  background: teal;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.form-box button:hover {
+  background: #006666;
+}
